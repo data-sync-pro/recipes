@@ -1,0 +1,46 @@
+[debug] [2026-11-26T17:48:35.072Z] ----------------------------------------------------------------------
+[debug] [2026-11-26T17:48:35.075Z] Command:       D:\Tools\Node js\node.exe C:\Users\Owner\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js deploy --only hosting --config firebase.homepage.json --project datasyncpro --non-interactive
+[debug] [2026-11-26T17:48:35.075Z] CLI Version:   15.36.0
+[debug] [2026-11-26T17:48:35.075Z] Platform:      win32
+[debug] [2026-11-26T17:48:35.075Z] Node Version:  v22.11.0
+[debug] [2026-11-26T17:48:35.076Z] Detected Agent: claude-code_2-1-331_agent
+[debug] [2026-11-26T17:48:35.076Z] Time:          Thu Nov 26 2026 12:48:35 GMT-0500 (Eastern Standard Time)
+[debug] [2026-11-26T17:48:35.076Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-11-26T17:49:00.089Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-11-26T17:49:00.090Z] > authorizing via signed-in user (xuehang.xu@datasyncpro.io)
+[debug] [2026-11-26T17:49:00.090Z] [iam] checking project datasyncpro for permissions ["firebase.projects.get","firebasehosting.sites.update"]
+[debug] [2026-11-26T17:49:00.098Z] Checked if tokens are valid: false, expires at: 1795473713878
+[debug] [2026-11-26T17:49:00.098Z] Checked if tokens are valid: false, expires at: 1795473713878
+[debug] [2026-11-26T17:49:00.098Z] > refreshing access token with scopes: []
+[debug] [2026-11-26T17:49:00.100Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-11-26T17:49:00.100Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-11-26T17:49:00.300Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 400
+[debug] [2026-11-26T17:49:00.300Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[error] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[error] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[debug] [2026-11-26T17:49:00.301Z] [iam] error while checking permissions, command may fail: Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[debug] [2026-11-26T17:49:00.301Z] Checked if tokens are valid: false, expires at: 1795473713878
+[debug] [2026-11-26T17:49:00.302Z] Checked if tokens are valid: false, expires at: 1795473713878
+[debug] [2026-11-26T17:49:00.302Z] > refreshing access token with scopes: []
+[debug] [2026-11-26T17:49:00.302Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-11-26T17:49:00.302Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-11-26T17:49:00.375Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 400
+[debug] [2026-11-26T17:49:00.375Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[error] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[error] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[debug] [2026-11-26T17:49:00.375Z] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[error] 
+[error] Error: Assertion failed: resolving hosting target of a site with no site name or target name. This should have caused an error earlier
