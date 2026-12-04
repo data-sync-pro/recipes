@@ -10912,6 +10912,26 @@ body.sn-hero {
   --sh-3: 0 1px 0 rgba(0, 0, 0, .25), 0 24px 60px -24px rgba(0, 0, 0, .6), 0 0 0 1px rgba(255, 255, 255, .06);
 }
 
+/* Modal forms (demo request / partner / plan config): white sheet on the
+   dark theme - light tokens scoped to the card, fields a touch of gray. */
+body.sn-hero .pcm-card {
+  background: #FFFFFF;
+  --paper-2: #F2F4F8;
+  --paper-3: #EAEEF3;
+  --card: #F6F8F9;
+  --card-2: #F2F4F6;
+  --ink: #0E141C;
+  --ink-head: #0B2227;
+  --ink-2: #2D3340;
+  --ink-3: #5E6878;
+  --mute: #8A93A1;
+  --rule: #E3E7EE;
+  --rule-2: #C9D0DA;
+  --brand-ink: #0B5E60;
+  --brand-soft: #E0EFEF;
+  --good: #117D4F;
+}
+
 body.sn-hero .hero-rotator,
 body.sn-hero .cap-viz,
 body.sn-hero .surface-viz,
