@@ -1,0 +1,84 @@
+{
+  "sections": [
+    {
+      "name": "Fixes",
+      "items": [
+        {
+          "title": "Dry Run updated the Source Object Writeback Field",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Fixed an issue where Dry Run Batch updated the Source Object Writeback Field on source records."
+            }
+          ]
+        },
+        {
+          "title": "Fields cut off in Data List Mass Edit",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Fixed an issue where the Data List Mass Edit window could not be scrolled when displaying many fields."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Changes",
+      "items": [
+        {
+          "title": "$CONTEXT_RECORD_ID renamed to $PAGE_RECORD_ID",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "The global variable `$CONTEXT_RECORD_ID` is now `$PAGE_RECORD_ID`. Update any transformations that use `$CONTEXT_RECORD_ID`."
+            }
+          ]
+        },
+        {
+          "title": "Two Executable fields renamed",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Update any references to the previous API names."
+            },
+            {
+              "type": "table",
+              "columns": ["Previous API Name", "New API Name"],
+              "rows": [
+                ["Scheduleable__c", "Schedulable__c"],
+                ["QShowResultsInTilesOnSmallScreen__c", "QShowTilesOnSmallScreen__c"]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Clearer help text",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": ["Help text on more than 50 fields has been rewritten for clarity. See the ",
+                { "text": "User Manual", "href": "/user-manual" },
+                " for the updated text."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Enhancements",
+      "items": [
+        {
+          "title": "Re-execute batches with a Joiner",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Batches with a Joiner can now be re-executed through Re-execute, Re-execute Failed, and Auto Retry Failed Batches."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
