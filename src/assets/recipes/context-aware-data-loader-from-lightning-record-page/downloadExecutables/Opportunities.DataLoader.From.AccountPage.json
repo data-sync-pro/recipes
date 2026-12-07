@@ -1,4 +1,7 @@
 {
+  "exportedAt": "2026-12-07T13:16:13.044Z",
+  "sourceOrgId": "00DDC0000000qNy2AI",
+  "pipelines": [],
   "executables": [
     {
       "Name": "Opportunities.DataLoader.From.AccountPage",
@@ -31,7 +34,6 @@
       "pushtopics__QRowAction__c": true,
       "pushtopics__QShowMassEditButton__c": true,
       "pushtopics__QShowPicklistLabels__c": true,
-      "pushtopics__QShowResultsInTilesOnSmallScreen__c": true,
       "pushtopics__QShowRowActionClone__c": true,
       "pushtopics__QShowRowActionDelete__c": true,
       "pushtopics__QShowRowActionEdit__c": true,
@@ -40,6 +42,9 @@
       "pushtopics__TargetMatchingField__c": "SourceSystemID__c",
       "pushtopics__TargetObjectName__c": "Opportunity",
       "pushtopics__TargetQueryString__c": "SELECT Id, Name, Amount, CloseDate, StageName, SourceSystemID__c FROM Opportunity",
+      "pushtopics__Pipeline__r": {
+        "pushtopics__ApiName__c": "Opportunity.DataLoaders"
+      },
       "pushtopics__FieldMappings__r": [
         {
           "Name": "Name",
@@ -49,7 +54,6 @@
           "pushtopics__Label__c": "Name",
           "pushtopics__Length__c": 120,
           "pushtopics__Mapping__c": "Name",
-          "pushtopics__Nillable__c": true,
           "pushtopics__Type__c": "string",
           "pushtopics__Updateable__c": true
         },
@@ -73,7 +77,6 @@
           "pushtopics__Label__c": "Close Date",
           "pushtopics__Length__c": 0,
           "pushtopics__Mapping__c": "CloseDate",
-          "pushtopics__Nillable__c": true,
           "pushtopics__Type__c": "date",
           "pushtopics__Updateable__c": true
         },
@@ -85,7 +88,6 @@
           "pushtopics__Label__c": "Stage",
           "pushtopics__Length__c": 255,
           "pushtopics__Mapping__c": "StageName",
-          "pushtopics__Nillable__c": true,
           "pushtopics__Type__c": "picklist",
           "pushtopics__Updateable__c": true
         },
@@ -95,7 +97,7 @@
           "pushtopics__Createable__c": true,
           "pushtopics__Label__c": "Account ID",
           "pushtopics__Length__c": 18,
-          "pushtopics__Mapping__c": "$CONTEXT_RECORD_ID",
+          "pushtopics__Mapping__c": "$PAGE_RECORD_ID",
           "pushtopics__Nillable__c": true,
           "pushtopics__ReferenceToOptions__c": "[\"Account\"]",
           "pushtopics__RelationshipName__c": "Account",
@@ -109,17 +111,14 @@
           "pushtopics__ExternalId__c": true,
           "pushtopics__IsTargetMatchingField__c": true,
           "pushtopics__Label__c": "Source System ID",
-          "pushtopics__Length__c": 18,
+          "pushtopics__Length__c": 50,
           "pushtopics__Mapping__c": "Id",
           "pushtopics__Nillable__c": true,
           "pushtopics__Type__c": "string",
           "pushtopics__Updateable__c": true
         }
-      ],
-      "pushtopics__Connection__r": {
-        "pushtopics__IsCurrentOrg__c": true,
-        "Id": "a07DC000004hAELYA2"
-      }
+      ]
     }
-  ]
+  ],
+  "variables": []
 }
