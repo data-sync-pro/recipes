@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-07T23:00:01.025Z",
+  "exportedAt": "2026-12-08T00:25:58.113Z",
   "sourceOrgId": "00DDI0000008ksK2AQ",
   "pipelines": [
     {
@@ -40,6 +40,7 @@
           "pushtopics__QColumnFilterEnabled__c": true,
           "pushtopics__QShowMassEditButton__c": true,
           "pushtopics__QShowPicklistLabels__c": true,
+          "pushtopics__QShowTilesOnSmallScreen__c": true,
           "pushtopics__QShowRowActionClone__c": true,
           "pushtopics__QShowRowActionDelete__c": true,
           "pushtopics__QShowRowActionEdit__c": true,
@@ -80,6 +81,7 @@
           "pushtopics__QColumnFilterEnabled__c": true,
           "pushtopics__QShowMassEditButton__c": true,
           "pushtopics__QShowPicklistLabels__c": true,
+          "pushtopics__QShowTilesOnSmallScreen__c": true,
           "pushtopics__QShowRowActionClone__c": true,
           "pushtopics__QShowRowActionDelete__c": true,
           "pushtopics__QShowRowActionEdit__c": true,
@@ -120,6 +122,7 @@
           "pushtopics__QColumnFilterEnabled__c": true,
           "pushtopics__QShowMassEditButton__c": true,
           "pushtopics__QShowPicklistLabels__c": true,
+          "pushtopics__QShowTilesOnSmallScreen__c": true,
           "pushtopics__QShowRowActionClone__c": true,
           "pushtopics__QShowRowActionDelete__c": true,
           "pushtopics__QShowRowActionEdit__c": true,
