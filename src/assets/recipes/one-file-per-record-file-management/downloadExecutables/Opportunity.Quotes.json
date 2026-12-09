@@ -1,4 +1,7 @@
 {
+  "exportedAt": "2026-12-09T20:38:13.837Z",
+  "sourceOrgId": "00DDC0000000qNy2AI",
+  "pipelines": [],
   "executables": [
     {
       "Name": "Opportunity.Quotes",
@@ -29,19 +32,18 @@
       "pushtopics__QColumnFilterEnabled__c": true,
       "pushtopics__QShowMassEditButton__c": true,
       "pushtopics__QShowPicklistLabels__c": true,
-      "pushtopics__QShowResultsInTilesOnSmallScreen__c": true,
+      "pushtopics__QShowTilesOnSmallScreen__c": true,
       "pushtopics__QShowRowActionClone__c": true,
       "pushtopics__QShowRowActionDelete__c": true,
       "pushtopics__QShowRowActionEdit__c": true,
       "pushtopics__RetrieveParameters__c": "OpportunityId = :Id",
       "pushtopics__SeqNo__c": 20,
-      "pushtopics__SourceObjectContentDocumentIdField__c": "QuotePdfFileID__c",
       "pushtopics__SourceObjectName__c": "Quote",
-      "pushtopics__Connection__r": {
-        "pushtopics__IsCurrentOrg__c": true,
-        "Id": "a07DC000004hAELYA2"
+      "pushtopics__Pipeline__r": {
+        "pushtopics__ApiName__c": "Opportunity.Related.DataLists"
       },
       "pushtopics__FieldMappings__r": []
     }
-  ]
+  ],
+  "variables": []
 }

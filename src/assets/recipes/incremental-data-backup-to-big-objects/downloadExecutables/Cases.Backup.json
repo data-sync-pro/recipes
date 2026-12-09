@@ -1,4 +1,7 @@
 {
+  "exportedAt": "2026-12-09T20:33:45.131Z",
+  "sourceOrgId": "00DDC0000000qNy2AI",
+  "pipelines": [],
   "executables": [
     {
       "Name": "Cases.Backup",
@@ -28,20 +31,24 @@
       "pushtopics__QQueryManagerToggleable__c": true,
       "pushtopics__QRetrieveFields__c": "Subject, TYPEOF Owner WHEN User THEN Name ELSE Name END, Priority, Status, LastModifiedDate, LastModifiedBy.Name",
       "pushtopics__QRowAction__c": true,
+      "pushtopics__QColumnFilterEnabled__c": true,
       "pushtopics__QShowMassEditButton__c": true,
       "pushtopics__QShowPicklistLabels__c": true,
-      "pushtopics__QShowResultsInTilesOnSmallScreen__c": true,
+      "pushtopics__QShowTilesOnSmallScreen__c": true,
       "pushtopics__QShowRowActionClone__c": true,
       "pushtopics__QShowRowActionDelete__c": true,
       "pushtopics__QShowRowActionEdit__c": true,
       "pushtopics__RetrieveOrderBy__c": "LastModifiedDate DESC",
-      "pushtopics__Scheduleable__c": true,
+      "pushtopics__Schedulable__c": true,
       "pushtopics__SelfExecutable__c": true,
       "pushtopics__SeqNo__c": 10,
       "pushtopics__SourceObjectName__c": "Case",
       "pushtopics__TargetBigObjectIndexFields__c": "RecordID__c",
       "pushtopics__TargetObjectName__c": "Case__b",
       "pushtopics__TargetQueryString__c": "SELECT RecordID__c, CaseNumber__c, Subject__c, Priority__c, Status__c, ContactEmail__c, ClosedDate__c FROM Case__b LIMIT 5000",
+      "pushtopics__Pipeline__r": {
+        "pushtopics__ApiName__c": "Data.Backup.Batches"
+      },
       "pushtopics__FieldMappings__r": [
         {
           "Name": "CaseNumber__c",
@@ -189,5 +196,6 @@
         }
       ]
     }
-  ]
+  ],
+  "variables": []
 }

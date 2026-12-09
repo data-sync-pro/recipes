@@ -1,4 +1,7 @@
 {
+  "exportedAt": "2026-12-09T20:26:20.286Z",
+  "sourceOrgId": "00DDC0000000qNy2AI",
+  "pipelines": [],
   "executables": [
     {
       "Name": "Account.OpenOpportunities",
@@ -27,9 +30,10 @@
       "pushtopics__QResultsTitle__c": "Open Opportunities",
       "pushtopics__QRetrieveFields__c": "Name, StageName, Amount, Type, CloseDate, Owner.Name, LastModifiedDate",
       "pushtopics__QRowAction__c": true,
+      "pushtopics__QColumnFilterEnabled__c": true,
       "pushtopics__QShowMassEditButton__c": true,
       "pushtopics__QShowPicklistLabels__c": true,
-      "pushtopics__QShowResultsInTilesOnSmallScreen__c": true,
+      "pushtopics__QShowTilesOnSmallScreen__c": true,
       "pushtopics__QShowRowActionClone__c": true,
       "pushtopics__QShowRowActionDelete__c": true,
       "pushtopics__QShowRowActionEdit__c": true,
@@ -38,14 +42,13 @@
       "pushtopics__SeqNo__c": 10,
       "pushtopics__SourceObjectName__c": "Opportunity",
       "pushtopics__QActionButtons__r": {
-        "pushtopics__ApiName__c": "Account.OpenOpportunities.ActionButtons",
-        "Id": "a0DDC0000074jwp2AA"
+        "pushtopics__ApiName__c": "Account.OpenOpportunities.ActionButtons"
       },
-      "pushtopics__Connection__r": {
-        "pushtopics__IsCurrentOrg__c": true,
-        "Id": "a07DC000004hAELYA2"
+      "pushtopics__Pipeline__r": {
+        "pushtopics__ApiName__c": "Account.Related.Datalists"
       },
       "pushtopics__FieldMappings__r": []
     }
-  ]
+  ],
+  "variables": []
 }

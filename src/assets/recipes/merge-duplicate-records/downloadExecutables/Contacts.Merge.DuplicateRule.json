@@ -1,4 +1,7 @@
 {
+  "exportedAt": "2026-12-09T20:37:35.292Z",
+  "sourceOrgId": "00DDC0000000qNy2AI",
+  "pipelines": [],
   "executables": [
     {
       "Name": "Contacts.Merge.DuplicateRule",
@@ -35,9 +38,10 @@
       "pushtopics__QQueryManagerToggleable__c": true,
       "pushtopics__QRetrieveFields__c": "Name, Title, LeadSource, Email, Department, Description, Phone, MailingAddress, LastModifiedDate",
       "pushtopics__QRowAction__c": true,
+      "pushtopics__QColumnFilterEnabled__c": true,
       "pushtopics__QShowMassEditButton__c": true,
       "pushtopics__QShowPicklistLabels__c": true,
-      "pushtopics__QShowResultsInTilesOnSmallScreen__c": true,
+      "pushtopics__QShowTilesOnSmallScreen__c": true,
       "pushtopics__QShowRowActionClone__c": true,
       "pushtopics__QShowRowActionDelete__c": true,
       "pushtopics__QShowRowActionEdit__c": true,
@@ -48,7 +52,11 @@
       "pushtopics__SeqNo__c": 10,
       "pushtopics__SourceObjectName__c": "Contact",
       "pushtopics__TargetObjectName__c": "Contact",
+      "pushtopics__Pipeline__r": {
+        "pushtopics__ApiName__c": "Contact.ActionButtons"
+      },
       "pushtopics__FieldMappings__r": []
     }
-  ]
+  ],
+  "variables": []
 }

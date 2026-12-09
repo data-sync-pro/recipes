@@ -1,9 +1,13 @@
 {
+  "exportedAt": "2026-12-09T20:37:08.763Z",
+  "sourceOrgId": "00DDC0000000qNy2AI",
+  "pipelines": [],
   "executables": [
     {
       "Name": "Contact.Mask",
       "pushtopics__Action__c": "Update",
       "pushtopics__ActionObjectName__c": "Contact",
+      "pushtopics__ActionToBulkAPI__c": true,
       "pushtopics__ApiName__c": "Contact.Mask",
       "pushtopics__ApplicableForActionButton__c": true,
       "pushtopics__ApplicableForSelfAdaptiveTrigger__c": true,
@@ -16,7 +20,6 @@
       "pushtopics__IsSourceTargetSameOrgSameObject__c": true,
       "pushtopics__IsTargetMatchingFieldAndMappingSame__c": true,
       "pushtopics__IsTargetObjectQueryable__c": true,
-      "pushtopics__LogToFile__c": true,
       "pushtopics__OriginID__c": "a09DH0000051wR5YAI",
       "pushtopics__QColumnWidthsMode__c": "fixed",
       "pushtopics__QCreateable__c": true,
@@ -30,20 +33,23 @@
       "pushtopics__QQueryManagerToggleable__c": true,
       "pushtopics__QRetrieveFields__c": "Name, Birthdate, Email, ContactSource, Account.Name",
       "pushtopics__QRowAction__c": true,
+      "pushtopics__QColumnFilterEnabled__c": true,
       "pushtopics__QShowMassEditButton__c": true,
       "pushtopics__QShowPicklistLabels__c": true,
-      "pushtopics__QShowResultsInTilesOnSmallScreen__c": true,
+      "pushtopics__QShowTilesOnSmallScreen__c": true,
       "pushtopics__QShowRowActionClone__c": true,
       "pushtopics__QShowRowActionDelete__c": true,
       "pushtopics__QShowRowActionEdit__c": true,
-      "pushtopics__RetrieveLimit__c": 100,
-      "pushtopics__Scheduleable__c": true,
+      "pushtopics__Schedulable__c": true,
       "pushtopics__SelfExecutable__c": true,
       "pushtopics__SeqNo__c": 20,
       "pushtopics__SourceObjectName__c": "Contact",
       "pushtopics__TargetMatchingField__c": "Id",
       "pushtopics__TargetObjectName__c": "Contact",
       "pushtopics__TargetQueryString__c": "SELECT Id, Name, Birthdate, Department, Email, Account.Name FROM Contact",
+      "pushtopics__Pipeline__r": {
+        "pushtopics__ApiName__c": "Sandbox.Data.Sanitization"
+      },
       "pushtopics__FieldMappings__r": [
         {
           "Name": "Id",
@@ -122,5 +128,6 @@
         }
       ]
     }
-  ]
+  ],
+  "variables": []
 }

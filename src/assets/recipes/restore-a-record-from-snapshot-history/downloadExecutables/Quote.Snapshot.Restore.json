@@ -1,4 +1,7 @@
 {
+  "exportedAt": "2026-12-09T20:39:16.129Z",
+  "sourceOrgId": "00DDC0000000qNy2AI",
+  "pipelines": [],
   "executables": [
     {
       "Name": "Quote.Snapshot.Restore",
@@ -31,9 +34,10 @@
       "pushtopics__QQueryManagerToggleable__c": true,
       "pushtopics__QRetrieveFields__c": "Id, Name__c, Status__c, Email__c, LastModifiedDate__c, LastModifiedBy__c",
       "pushtopics__QRowAction__c": true,
+      "pushtopics__QColumnFilterEnabled__c": true,
       "pushtopics__QShowMassEditButton__c": true,
       "pushtopics__QShowPicklistLabels__c": true,
-      "pushtopics__QShowResultsInTilesOnSmallScreen__c": true,
+      "pushtopics__QShowTilesOnSmallScreen__c": true,
       "pushtopics__QShowRowActionClone__c": true,
       "pushtopics__QShowRowActionDelete__c": true,
       "pushtopics__QShowRowActionEdit__c": true,
@@ -47,6 +51,9 @@
       "pushtopics__SourceObjectName__c": "QuoteSnapshot__b",
       "pushtopics__TargetMatchingField__c": "Id",
       "pushtopics__TargetObjectName__c": "Quote",
+      "pushtopics__Pipeline__r": {
+        "pushtopics__ApiName__c": "Quote.Related.DataLists"
+      },
       "pushtopics__FieldMappings__r": [
         {
           "Name": "Id",
@@ -200,5 +207,6 @@
         }
       ]
     }
-  ]
+  ],
+  "variables": []
 }

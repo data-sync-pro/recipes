@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-07T13:12:09.935Z",
+  "exportedAt": "2026-12-09T20:30:22.552Z",
   "sourceOrgId": "00DDC0000000qNy2AI",
   "pipelines": [],
   "executables": [
@@ -37,8 +37,10 @@
       "pushtopics__QPageSize__c": 10,
       "pushtopics__QQueryManagerToggleable__c": true,
       "pushtopics__QRetrieveFields__c": "Id",
+      "pushtopics__QColumnFilterEnabled__c": true,
       "pushtopics__QShowMassEditButton__c": true,
       "pushtopics__QShowPicklistLabels__c": true,
+      "pushtopics__QShowTilesOnSmallScreen__c": true,
       "pushtopics__QShowRowActionClone__c": true,
       "pushtopics__QShowRowActionDelete__c": true,
       "pushtopics__QShowRowActionEdit__c": true,
