@@ -1,0 +1,32 @@
+<p>
+  A metadata deployment that modifies an Apex class invalidates some or all
+  Platform Cache in the org
+  (<a
+    href="https://developer.salesforce.com/docs/platform/apex-dev/references/apex-dev/apex-platform-cache-limitations.html"
+    target="_blank"
+    rel="noopener noreferrer"
+    >Platform Cache Considerations</a
+  >). When
+  <strong>Bypass Queueable Delegation</strong> is unchecked, DSP relies upon Platform
+  Cache to update the Execution status as a Batch Execution finishes. If such a
+  deployment happens within the few seconds of a Batch Execution finishing, the
+  status isn't updated to <strong>Completed</strong>, although all records are
+  processed.
+</p>
+
+<p><strong>Recommendations:</strong></p>
+<ul>
+  <li>
+    Enable <strong>Bypass Queueable Delegation</strong> if your org deploys
+    frequently. This may reduce batch processing performance.
+  </li>
+  <li>Avoid deployments during batch processing when possible.</li>
+</ul>
+
+<p><strong>If the Execution Status Isn't Updated:</strong></p>
+<p>
+  Once all related asynchronous jobs have finished, the running user can
+  manually set the Execution status to <strong>Completed</strong>. If another
+  user updates the status instead, that user becomes the running user for the
+  remaining batch jobs in the pipeline.
+</p>

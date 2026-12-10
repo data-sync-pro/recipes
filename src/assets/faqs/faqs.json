@@ -262,15 +262,6 @@
                      "isActive":  true
                  },
                  {
-                     "id":  "e32e6c25-560e-4798-8a43-894b368136d1",
-                     "folderId":  "why-can-an-execution-get-stuck-when-bypass-queueable-delegation-is-unchecked",
-                     "question":  "Why can an Execution get stuck when Bypass Queueable Delegation is unchecked?",
-                     "category":  "Rules Engines",
-                     "subCategory":  "Batch",
-                     "seqNo":  141,
-                     "isActive":  true
-                 },
-                 {
                      "id":  "a0oEc000005JohqIAC",
                      "folderId":  "is-it-possible-to-revert-the-changes-made-a-batch-execution",
                      "question":  "Is it possible to revert the changes made a batch execution?",
@@ -295,6 +286,15 @@
                      "category":  "Rules Engines",
                      "subCategory":  "Batch",
                      "seqNo":  155,
+                     "isActive":  true
+                 },
+                 {
+                     "id":  "e32e6c25-560e-4798-8a43-894b368136d1",
+                     "folderId":  "what-needs-to-be-considered-during-metadata-deployments",
+                     "question":  "What needs to be considered during metadata deployments?",
+                     "category":  "Rules Engines",
+                     "subCategory":  "Batch",
+                     "seqNo":  156,
                      "isActive":  true
                  },
                  {

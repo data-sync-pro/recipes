@@ -118,14 +118,18 @@ html {
 // Single source of truth for inline content links. Both the setup block
 // (a.setup-link[-external], built by renderContent() in block.component.ts) and
 // the recipe detail page (.content-section, overview/use-cases) and the shared
-// callout (.callout-content, e.g. hand-written <a> in transformation doc JSON) reach
+// callout (.callout-content, e.g. hand-written <a> in transformation doc JSON) and
+// FAQ answers (.faq-answer, hand-written <a> in answer.html) reach
 // the DOM via [innerHTML], which bypasses Angular's view encapsulation — so a
 // component-scoped rule never matches them. They must be styled globally, same
 // reason as the setup <strong>/<code> rules above. Keep the brand color defined here only.
+// FAQ auto-linked terms (a.rules-engine-link, auto-link.service.ts) are excluded:
+// they keep their own dark text + new-window icon.
 a.setup-link,
 a.setup-link-external,
 .content-section a,
-.callout-content a {
+.callout-content a,
+.faq-answer a:not(.rules-engine-link) {
   color: #2253B2;
   text-decoration: underline;
   text-decoration-color: #2253B2;

@@ -318,10 +318,10 @@
 /faqs/rules-engines/batch/how-do-i-easily-create-batch-executables-for-parentchild-data-syncs
 /faqs/rules-engines/batch/how-are-logs-tracked-for-running-a-batch-executable
 /faqs/rules-engines/batch/does-dsp-allow-re-execution-of-failed-batches
-/faqs/rules-engines/batch/why-can-an-execution-get-stuck-when-bypass-queueable-delegation-is-unchecked
 /faqs/rules-engines/batch/is-it-possible-to-revert-the-changes-made-a-batch-execution
 /faqs/rules-engines/batch/how-do-i-implement-incremental-retrieval
 /faqs/rules-engines/batch/what-should-i-consider-before-enabling-bulk-api
+/faqs/rules-engines/batch/what-needs-to-be-considered-during-metadata-deployments
 /faqs/rules-engines/batch/how-can-i-set-up-notifications-for-completed-batch-executions
 /faqs/rules-engines/batch/how-can-i-test-a-batch-executable-on-a-small-sample-before-running-it-on-the-full-dataset
 /faqs/rules-engines/batch/how-should-i-structure-a-complex-batch-job-with-multiple-actions
