@@ -1,4 +1,7 @@
 {
+  "exportedAt": "2026-12-09T20:36:42.091Z",
+  "sourceOrgId": "00DDC0000000qNy2AI",
+  "pipelines": [],
   "executables": [
     {
       "Name": "Account.OrgB.OpenOpportunities",
@@ -27,19 +30,17 @@
       "pushtopics__QResultsTitle__c": "OrgB Open Opportunities",
       "pushtopics__QRetrieveFields__c": "Name, Amount, StageName, CloseDate, LastModifiedDate, LastModifiedBy.Name",
       "pushtopics__QRowAction__c": true,
+      "pushtopics__QColumnFilterEnabled__c": true,
       "pushtopics__QShowMassEditButton__c": true,
       "pushtopics__QShowPicklistLabels__c": true,
-      "pushtopics__QShowResultsInTilesOnSmallScreen__c": true,
+      "pushtopics__QShowTilesOnSmallScreen__c": true,
       "pushtopics__QShowRowActionClone__c": true,
       "pushtopics__QShowRowActionDelete__c": true,
       "pushtopics__QShowRowActionEdit__c": true,
       "pushtopics__RetrieveParameters__c": "Account.SourceSystemID__c = :SourceSystemID__c AND IsClosed = FALSE",
       "pushtopics__SourceObjectName__c": "Opportunity",
-      "pushtopics__Connection__r": {
-        "pushtopics__IsCurrentOrg__c": true,
-        "Id": "a07DC000004hAELYA2"
-      },
       "pushtopics__FieldMappings__r": []
     }
-  ]
+  ],
+  "variables": []
 }

@@ -1,4 +1,7 @@
 {
+  "exportedAt": "2026-12-09T20:38:55.837Z",
+  "sourceOrgId": "00DDC0000000qNy2AI",
+  "pipelines": [],
   "executables": [
     {
       "Name": "Quote.Snapshot.Insert",
@@ -30,9 +33,10 @@
       "pushtopics__QQueryManagerToggleable__c": true,
       "pushtopics__QRetrieveFields__c": "Id",
       "pushtopics__QRowAction__c": true,
+      "pushtopics__QColumnFilterEnabled__c": true,
       "pushtopics__QShowMassEditButton__c": true,
       "pushtopics__QShowPicklistLabels__c": true,
-      "pushtopics__QShowResultsInTilesOnSmallScreen__c": true,
+      "pushtopics__QShowTilesOnSmallScreen__c": true,
       "pushtopics__QShowRowActionClone__c": true,
       "pushtopics__QShowRowActionDelete__c": true,
       "pushtopics__QShowRowActionEdit__c": true,
@@ -44,6 +48,9 @@
       "pushtopics__TargetObjectName__c": "QuoteSnapshot__b",
       "pushtopics__Trigger__c": true,
       "pushtopics__TriggerAction__c": true,
+      "pushtopics__Pipeline__r": {
+        "pushtopics__ApiName__c": "Quote.Triggers"
+      },
       "pushtopics__FieldMappings__r": [
         {
           "Name": "Description__c",
@@ -239,5 +246,6 @@
         }
       ]
     }
-  ]
+  ],
+  "variables": []
 }

@@ -1,4 +1,7 @@
 {
+  "exportedAt": "2026-12-09T20:31:11.254Z",
+  "sourceOrgId": "00DDC0000000qNy2AI",
+  "pipelines": [],
   "executables": [
     {
       "Name": "DuplicateRecordSet.DuplicateRecordItems.Contact.Merge",
@@ -32,20 +35,24 @@
       "pushtopics__QQueryManagerToggleable__c": true,
       "pushtopics__QRetrieveFields__c": "Id, Name, RecordCount, CreatedDate, LastModifiedDate, LastModifiedBy.Name, Parent.Name",
       "pushtopics__QRowAction__c": true,
+      "pushtopics__QColumnFilterEnabled__c": true,
       "pushtopics__QShowMassEditButton__c": true,
       "pushtopics__QShowPicklistLabels__c": true,
-      "pushtopics__QShowResultsInTilesOnSmallScreen__c": true,
+      "pushtopics__QShowTilesOnSmallScreen__c": true,
       "pushtopics__QShowRowActionClone__c": true,
       "pushtopics__QShowRowActionDelete__c": true,
       "pushtopics__QShowRowActionEdit__c": true,
       "pushtopics__RetrieveParameters__c": "ParentId = '0PBDC0000008OJS4A2'",
-      "pushtopics__Scheduleable__c": true,
+      "pushtopics__Schedulable__c": true,
       "pushtopics__SelfExecutable__c": true,
       "pushtopics__SeqNo__c": 10,
       "pushtopics__SourceObjectName__c": "DuplicateRecordSet",
       "pushtopics__TargetMatchingField__c": "DuplicateRecordSetId",
       "pushtopics__TargetObjectName__c": "DuplicateRecordItem",
       "pushtopics__TargetQueryString__c": "SELECT Id, Name, RecordId, IsDeleted, CreatedDate, LastModifiedDate, DuplicateRecordSet.Name FROM DuplicateRecordItem",
+      "pushtopics__Pipeline__r": {
+        "pushtopics__ApiName__c": "Contact.Batches"
+      },
       "pushtopics__FieldMappings__r": [
         {
           "Name": "DuplicateRecordSetId",
@@ -63,5 +70,6 @@
         }
       ]
     }
-  ]
+  ],
+  "variables": []
 }

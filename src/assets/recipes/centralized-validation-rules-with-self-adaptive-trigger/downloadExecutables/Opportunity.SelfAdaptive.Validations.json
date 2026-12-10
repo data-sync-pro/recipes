@@ -1,4 +1,7 @@
 {
+  "exportedAt": "2026-12-09T20:31:48.754Z",
+  "sourceOrgId": "00DDC0000000qNy2AI",
+  "pipelines": [],
   "executables": [
     {
       "Name": "Opportunity.SelfAdaptive.Validations",
@@ -31,9 +34,10 @@
       "pushtopics__QQueryManagerToggleable__c": true,
       "pushtopics__QRetrieveFields__c": "Name, Type, Amount, LastModifiedDate, Account.Owner.Name, Owner.Name",
       "pushtopics__QRowAction__c": true,
+      "pushtopics__QColumnFilterEnabled__c": true,
       "pushtopics__QShowMassEditButton__c": true,
       "pushtopics__QShowPicklistLabels__c": true,
-      "pushtopics__QShowResultsInTilesOnSmallScreen__c": true,
+      "pushtopics__QShowTilesOnSmallScreen__c": true,
       "pushtopics__QShowRowActionClone__c": true,
       "pushtopics__QShowRowActionDelete__c": true,
       "pushtopics__QShowRowActionEdit__c": true,
@@ -44,6 +48,9 @@
       "pushtopics__TargetMatchingField__c": "Id",
       "pushtopics__TargetObjectName__c": "Opportunity",
       "pushtopics__Trigger__c": true,
+      "pushtopics__Pipeline__r": {
+        "pushtopics__ApiName__c": "Opportunity.Triggers"
+      },
       "pushtopics__FieldMappings__r": [
         {
           "Name": "Id",
@@ -84,5 +91,6 @@
         }
       ]
     }
-  ]
+  ],
+  "variables": []
 }

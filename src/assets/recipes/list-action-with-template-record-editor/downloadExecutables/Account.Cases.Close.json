@@ -1,4 +1,7 @@
 {
+  "exportedAt": "2026-12-09T20:35:53.985Z",
+  "sourceOrgId": "00DDC0000000qNy2AI",
+  "pipelines": [],
   "executables": [
     {
       "Name": "Account.Cases.Close",
@@ -10,13 +13,14 @@
       "pushtopics__AllInternalUsersHaveReadAccess__c": true,
       "pushtopics__ApiName__c": "Account.Cases.Close",
       "pushtopics__ApplicableForActionButton__c": true,
-      "pushtopics__ApplicableForTriggerAction__c": true,
+      "pushtopics__ApplicableForSelfAdaptiveTrigger__c": true,
       "pushtopics__BatchSize__c": 200,
       "pushtopics__ErrorOutIfSourceAttributesMissing__c": true,
       "pushtopics__InternalType__c": "SalesforceToSalesforce",
       "pushtopics__IsSourceTargetCurrentOrgSameObject__c": true,
       "pushtopics__IsSourceTargetSameConnection__c": true,
       "pushtopics__IsSourceTargetSameOrgSameObject__c": true,
+      "pushtopics__IsTargetMatchingFieldAndMappingSame__c": true,
       "pushtopics__IsTargetObjectQueryable__c": true,
       "pushtopics__OriginID__c": "a09DC000003p3vcYAA",
       "pushtopics__PreActionEditFields__c": "Status, Comments",
@@ -34,9 +38,10 @@
       "pushtopics__QQueryManagerToggleable__c": true,
       "pushtopics__QRetrieveFields__c": "Id, Subject, CaseNumber, Status, Description",
       "pushtopics__QRowAction__c": true,
+      "pushtopics__QColumnFilterEnabled__c": true,
       "pushtopics__QShowMassEditButton__c": true,
       "pushtopics__QShowPicklistLabels__c": true,
-      "pushtopics__QShowResultsInTilesOnSmallScreen__c": true,
+      "pushtopics__QShowTilesOnSmallScreen__c": true,
       "pushtopics__QShowRowActionClone__c": true,
       "pushtopics__QShowRowActionDelete__c": true,
       "pushtopics__QShowRowActionEdit__c": true,
@@ -45,6 +50,9 @@
       "pushtopics__SourceObjectName__c": "Case",
       "pushtopics__TargetMatchingField__c": "Id",
       "pushtopics__TargetObjectName__c": "Case",
+      "pushtopics__Pipeline__r": {
+        "pushtopics__ApiName__c": "Account.Case.ActionButtom"
+      },
       "pushtopics__FieldMappings__r": [
         {
           "Name": "Id",
@@ -72,5 +80,6 @@
         }
       ]
     }
-  ]
+  ],
+  "variables": []
 }

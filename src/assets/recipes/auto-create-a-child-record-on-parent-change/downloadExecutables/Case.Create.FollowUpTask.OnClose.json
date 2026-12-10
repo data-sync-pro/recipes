@@ -1,4 +1,7 @@
 {
+  "exportedAt": "2026-12-09T20:29:45.665Z",
+  "sourceOrgId": "00DDC0000000qNy2AI",
+  "pipelines": [],
   "executables": [
     {
       "Name": "Case.Create.FollowUpTask.OnClose",
@@ -27,9 +30,10 @@
       "pushtopics__QQueryManagerToggleable__c": true,
       "pushtopics__QRetrieveFields__c": "CaseNumber, Subject, Status, Priority, Origin, Type, Account.Name, TYPEOF Owner WHEN User THEN Name ELSE Name END",
       "pushtopics__QRowAction__c": true,
+      "pushtopics__QColumnFilterEnabled__c": true,
       "pushtopics__QShowMassEditButton__c": true,
       "pushtopics__QShowPicklistLabels__c": true,
-      "pushtopics__QShowResultsInTilesOnSmallScreen__c": true,
+      "pushtopics__QShowTilesOnSmallScreen__c": true,
       "pushtopics__QShowRowActionClone__c": true,
       "pushtopics__QShowRowActionDelete__c": true,
       "pushtopics__QShowRowActionEdit__c": true,
@@ -42,6 +46,9 @@
       "pushtopics__TargetObjectName__c": "Task",
       "pushtopics__Trigger__c": true,
       "pushtopics__TriggerAction__c": true,
+      "pushtopics__Pipeline__r": {
+        "pushtopics__ApiName__c": "Case.Triggers"
+      },
       "pushtopics__FieldMappings__r": [
         {
           "Name": "OwnerId",
@@ -50,6 +57,7 @@
           "pushtopics__Label__c": "Assigned To ID",
           "pushtopics__Length__c": 18,
           "pushtopics__Mapping__c": "OwnerId",
+          "pushtopics__Nillable__c": true,
           "pushtopics__ReferenceToOptions__c": "[\"Group\",\"User\"]",
           "pushtopics__RelationshipName__c": "Owner",
           "pushtopics__Type__c": "reference",
@@ -107,5 +115,6 @@
         }
       ]
     }
-  ]
+  ],
+  "variables": []
 }
